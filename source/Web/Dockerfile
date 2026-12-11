@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM node:26.14.0 AS vue
+FROM --platform=$BUILDPLATFORM node:26.15.0 AS vue
 
 WORKDIR /app
 
